@@ -1,0 +1,157 @@
+
+/* ABOUT SASA PAGE */
+
+body {
+    background-color: #d95746;
+}
+
+/* BLUE SECTION */
+
+.about-sasa-panel {
+    width: 86%;
+    max-width: 1600px;
+    height: 74vh;
+    min-height: 0;
+    margin: 0 auto;
+    padding: 3vh 3%;
+    background-color: #2455ce;
+    overflow: hidden;
+}
+
+/* ABOUT SASA HEADING */
+
+.about-sasa-panel h1 {
+    font-size: clamp(30px, 4vw, 64px);
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 4vh;
+}
+
+/* CONTENT AREA */
+
+.about-sasa-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 5%;
+    height: 54vh;
+    position: relative;
+}
+
+/* LEFT PARAGRAPH */
+
+.sasa-explanation {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 25px;
+    width: 27%;
+    max-width: 350px;
+    text-align: left;
+}
+
+/* RED ROUNDED BOX */
+
+.sasa-second-box {
+    width: 55%;
+    height: 55vh;
+    margin-top: 0;
+    background-color: #d95746;
+    border-radius: 30px;
+
+    position: absolute;
+    right: 0;
+    top: 40%;
+    transform: translateY(-50%);
+
+    padding: 25px 30px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* WHY SASA HEADING */
+
+.sasa-second-box h2 {
+    font-size: clamp(27px, 2.5vw, 40px);
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+/* WHY SASA PARAGRAPH */
+
+.why-sasa-paragraph {
+    font-size: 23px;
+    line-height: 1.65;
+    text-align: left;
+    margin: 0;
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 900px) {
+
+    .about-sasa-panel {
+        width: 90%;
+        height: auto;
+        min-height: 65vh;
+        padding: 25px 5%;
+        overflow: visible;
+    }
+
+    .about-sasa-panel h1 {
+        margin-bottom: 25px;
+    }
+
+    .about-sasa-content {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        gap: 25px;
+    }
+
+    .sasa-explanation {
+        width: 100%;
+        max-width: none;
+        margin-top: 20px;
+    }
+
+    .sasa-second-box {
+        position: static;
+        transform: none;
+        width: 100%;
+        height: 400px;
+    }
+
+}
+
+/* PHONE SCREENS */
+
+@media (max-width: 550px) {
+
+    .about-sasa-panel {
+        width: 94%;
+    }
+
+    .about-sasa-panel h1 {
+        font-size: 28px;
+    }
+
+    .sasa-explanation {
+        font-size: 17px;
+    }
+
+    .sasa-second-box {
+        height: 350px;
+        padding: 20px;
+    }
+
+    .sasa-second-box h2 {
+        font-size: 28px;
+    }
+
+    .why-sasa-paragraph {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+}

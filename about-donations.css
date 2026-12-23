@@ -1,0 +1,150 @@
+
+/* ABOUT DONATIONS PAGE */
+
+body {
+    background-color: #d95746;
+}
+
+/* BLUE SECTION */
+
+.about-donations-panel {
+    width: 86%;
+    max-width: 1600px;
+    height: 74vh;
+    min-height: 0;
+    margin: 0 auto;
+    padding: 3vh 3%;
+    background-color: #2455ce;
+    overflow: hidden;
+}
+
+.about-donations-panel h1 {
+    font-size: clamp(30px, 4vw, 64px);
+    font-weight: normal;
+    margin-bottom: 4vh;
+}
+
+/* CONTENT BESIDE EACH OTHER */
+
+.about-donations-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 5%;
+    height: 54vh;
+    position: relative;
+}
+
+/* FIRST PARAGRAPH */
+
+.donation-explanation {
+    font-size: clamp(16px, 1.4vw, 22px);
+    line-height: 1.6;
+    margin-top: 25px;
+    width: 30%;
+    max-width: 450px;
+    text-align: left;
+}
+
+/* SECOND RED ROUNDED BOX */
+
+.donation-second-box {
+    width: 55%;
+    height: 55vh;
+    margin-top: 0;
+    background-color: #d95746;
+    border-radius: 30px;
+
+    position: absolute;
+    right: 0;
+    top: 40%;
+    transform: translateY(-50%);
+
+    padding: 25px 30px;
+    box-sizing: border-box;
+}
+
+/* WHY DONATE HEADING */
+
+.donation-second-box h2 {
+    font-size: clamp(27px, 2.5vw, 40px);
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+/* WHY DONATE PARAGRAPH */
+
+.why-donate-paragraph {
+    font-size: 25px;
+    line-height: 1.8;
+    text-align: left;
+    margin: 0;
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 900px) {
+
+    .about-donations-panel {
+        width: 90%;
+        height: auto;
+        min-height: 65vh;
+        padding: 25px 5%;
+        overflow: visible;
+    }
+
+    .about-donations-panel h1 {
+        margin-bottom: 25px;
+    }
+
+    .about-donations-content {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        gap: 25px;
+    }
+
+    .donation-explanation {
+        width: 100%;
+        max-width: none;
+        margin-top: 20px;
+    }
+
+    .donation-second-box {
+        position: static;
+        transform: none;
+        width: 100%;
+        height: 400px;
+    }
+}
+
+/* PHONE SCREENS */
+
+@media (max-width: 550px) {
+
+    .about-donations-panel {
+        width: 94%;
+    }
+
+    .about-donations-panel h1 {
+        font-size: 28px;
+    }
+
+    .donation-explanation {
+        font-size: 17px;
+    }
+
+    .donation-second-box {
+        height: 350px;
+        padding: 20px;
+    }
+
+    .donation-second-box h2 {
+        font-size: 28px;
+    }
+
+    .why-donate-paragraph {
+        font-size: 20px;
+    }
+}

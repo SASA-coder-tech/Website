@@ -1,0 +1,136 @@
+
+/* CONTACT US PAGE */
+
+.contact-panel {
+    width: 86%;
+    max-width: 1600px;
+    min-height: 74vh;
+    padding: 3vh 3%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.contact-panel h1 {
+    font-size: clamp(28px, 3.3vw, 52px);
+    font-weight: 700;
+    margin-bottom: 2.5vh;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 3%;
+    align-items: stretch;
+}
+
+.contact-card {
+    background-color: #d95746;
+    border-radius: 18px;
+    padding: clamp(18px, 2.2vw, 32px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-card h2 {
+    font-size: clamp(21px, 2vw, 30px);
+    margin-bottom: 14px;
+}
+
+.contact-card p {
+    font-size: clamp(15px, 1.2vw, 18px);
+    line-height: 1.4;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px;
+    border: 2px solid #170b0b;
+    border-radius: 8px;
+    background: #fff;
+    color: #170b0b;
+    font: inherit;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    min-height: 175px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 3px solid #f1a092;
+    outline-offset: 2px;
+}
+
+.contact-send {
+    align-self: flex-start;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 23px;
+    background: #d95746;
+    color: #170b0b;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-send:hover {
+    filter: brightness(0.94);
+}
+
+.contact-status {
+    min-height: 20px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 900px) {
+    .contact-panel {
+        width: 90%;
+        min-height: 65vh;
+        padding: 25px 5%;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .contact-card {
+        min-height: 140px;
+    }
+}
+
+/* PHONE SCREENS */
+
+@media (max-width: 550px) {
+    .contact-panel {
+        width: 94%;
+        padding: 22px 5%;
+    }
+
+    .contact-panel h1 {
+        font-size: 30px;
+    }
+
+    .contact-form textarea {
+        min-height: 150px;
+    }
+}
